@@ -1,2 +1,2 @@
 Welcome to the financialanalyticsproject wiki!
-![](http://imgur.com/Dq38eb0)
+![Screenshot](http://imgur.com/Dq38eb0)
